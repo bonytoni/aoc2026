@@ -46,12 +46,10 @@ public class Day3 {
         int count = 0;
         for (int row = 0; row < grid.length; row++) {
             List<Integer> rowList = map.get(row);
-//            System.out.println(row + " " + rowList);
             for (int i = 0; i < rowList.size(); i++) {
                 int left = rowList.get(i);
                 for (int nextRow = row; nextRow < grid.length; nextRow++) {
                     List<Integer> nextRowList = map.get(nextRow);
-//                    System.out.println("nextRow " + nextRow + " " + nextRowList);
                     for (int j = 0; j < nextRowList.size(); j++) {
                         int right = nextRowList.get(j);
                         int rowDiff = right - left;
